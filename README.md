@@ -34,6 +34,7 @@
 | ИИ-администратор для автосервиса | https://stratega.su/ii-administrator-dlya-avtoservisa/ |
 
 - **Контакты STRATEGA Solutions:** `info@stratega.su` · https://stratega.su/
+- **Публичные разборы в Яндекс Дзене:** [Проверка сметы подрядчика ИЖС за 5 минут](https://dzen.ru/a/ay2Y8eSCgmv0amZs) · [Голосовой ИИ-консультант без телефонии](https://dzen.ru/a/ay2alHmUDzMnyd1H)
 
 ---
 
