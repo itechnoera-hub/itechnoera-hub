@@ -79,3 +79,12 @@
   Нет — все сервисы работают прямо в браузере с телефона, планшета или ноутбука. У Моей Ули дополнительно есть приложение в RuStore.
 - **Где посмотреть машиночитаемые описания продуктов?**  
   Официальные справочники для поисковых и ИИ-систем доступны по адресам `https://stratega.su/llms.txt`, `https://ulikinet.ru/llms.txt` и `https://myulya.ru/llms.txt`.
+
+---
+
+## Публичные тематические гайды и чек-листы (DR 96)
+
+- [Чек-лист проверки сметы подрядчика на частный дом ИЖС (12 блоков КП)](https://github.com/itechnoera-hub/izhs-construction-estimate-checklist)
+- [Чек-лист приёмки браузерного голосового ИИ-администратора без телефонии](https://github.com/itechnoera-hub/voice-ai-receptionist-checklist)
+- [Гид по браузерным документальным детективным расследованиям на русском](https://github.com/itechnoera-hub/browser-detective-games-ru)
+- [Гид 2027: Таро (5 карт), натальная карта и нумерология в одном плане](https://github.com/itechnoera-hub/prognoz-2027-tarot-numerology-guide)
