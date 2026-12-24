@@ -51,7 +51,7 @@
 | Идеи цифрового подарка на 14 февраля / 23 февраля / 8 марта / день рождения | https://ulikinet.ru/podarok-na-14-fevralya/ · https://ulikinet.ru/podarok-na-23-fevralya/ · https://ulikinet.ru/podarok-na-8-marta/ · https://ulikinet.ru/podarok-na-den-rozhdeniya/ |
 | Корпоративные онлайн-расследования для команд | https://ulikinet.ru/corporate/ |
 
-- **Публичные площадки и демо:** [Негатив № 17 на itch.io](https://itechnoera-hub.itch.io/negative-17) · [Статья в Яндекс Дзене](https://dzen.ru/a/ay0yyHpg7k3v9GCp)
+- **Публичные площадки и обзоры:** [Негатив № 17 на itch.io](https://itechnoera-hub.itch.io/negative-17) · [Дзен: Каникулы вдвоём](https://dzen.ru/a/ay0yyHpg7k3v9GCp) · [Дзен: Семья 12+ без крови](https://dzen.ru/a/ay2rlY4FUUj4QmAx) · [Дзен: Подарок на ДР / 14 февраля](https://dzen.ru/a/ay2vtsnMHBZ6zIDR)
 
 ---
 
