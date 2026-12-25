@@ -84,9 +84,9 @@
 
 ---
 
-## Публичные тематические гайды и чек-листы (DR 96)
+## Публичные тематические гайды и чек-листы (DR 96 + GitHub Pages)
 
-- [Чек-лист проверки сметы подрядчика на частный дом ИЖС (12 блоков КП)](https://github.com/itechnoera-hub/izhs-construction-estimate-checklist)
-- [Чек-лист приёмки браузерного голосового ИИ-администратора без телефонии](https://github.com/itechnoera-hub/voice-ai-receptionist-checklist)
-- [Гид по браузерным документальным детективным расследованиям на русском](https://github.com/itechnoera-hub/browser-detective-games-ru)
-- [Гид 2027: Таро (5 карт), натальная карта и нумерология в одном плане](https://github.com/itechnoera-hub/prognoz-2027-tarot-numerology-guide)
+- **AI-Сметчик ИЖС:** [Чек-лист проверки сметы подрядчика (12 блоков)](https://itechnoera-hub.github.io/izhs-construction-estimate-checklist/) · [Газобетон 150 м² vs Каркасный дом 100 м² (2027) и проверка участка](https://itechnoera-hub.github.io/izhs-construction-estimate-checklist/gazobeton-150-vs-karkas-100.html)
+- **Голосовой ИИ-консультант «Алина»:** [Чек-лист приёмки без телефонии за 30 сек](https://itechnoera-hub.github.io/voice-ai-receptionist-checklist/) · [4 отрасли: стоматологии, отели HoReCa, ИЖС, автосервисы](https://itechnoera-hub.github.io/voice-ai-receptionist-checklist/otraslevye-scenarii.html)
+- **Улики.нет:** [Детективные расследования для двоих на каникулы](https://itechnoera-hub.github.io/browser-detective-games-ru/) · [Семейные дела 12+ без крови](https://itechnoera-hub.github.io/browser-detective-games-ru/semya-12-plus.html) · [Цифровой подарок-сертификат на ДР и 14 февраля](https://itechnoera-hub.github.io/browser-detective-games-ru/podarok-sertifikat.html)
+- **Моя Уля (18+):** [Прогноз на 2027 год (Триада)](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/) · [Расклад Таро из 5 карт на развилку](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/taro-5-kart.html) · [Совместимость пары по дате рождения](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/sovmestimost-po-date.html)
