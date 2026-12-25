@@ -35,7 +35,7 @@
 
 - **Контакты STRATEGA Solutions:** `info@stratega.su` · https://stratega.su/
 - **Публичные разборы в Яндекс Дзене:** [Проверка сметы подрядчика ИЖС за 5 минут](https://dzen.ru/a/ay2Y8eSCgmv0amZs) · [Голосовой ИИ-консультант без телефонии](https://dzen.ru/a/ay2alHmUDzMnyd1H)
-- **Экспертные публикации в TenChat:** [Ночные заявки клиник и отелей (Алина)](https://tenchat.ru/media/6488927-golosovoy-iikonsultant-bez-telefonii-nochnyye-zayavki-dlya-klinik-i-oteley) · [7 дыр и чек-лист 12 блоков сметы ИЖС](https://tenchat.ru/media/6488928-kak-proverit-smetu-podryadchika-na-dom-za-5-minut-7-dyr-i-cheklist-12-blokov)
+- **Экспертные публикации в TenChat:** [Ночные заявки клиник и отелей (Алина)](https://tenchat.ru/media/6488927-golosovoy-iikonsultant-bez-telefonii-nochnyye-zayavki-dlya-klinik-i-oteley) · [4 отрасли: клиники, отели, ИЖС, автосервисы](https://tenchat.ru/media/6491459-vecherniye-zayavki-s-sayta-kak-kliniki-oteli-izhs-i-avtoservisy-zakryvayut-sliv) · [7 дыр и чек-лист 12 блоков сметы ИЖС](https://tenchat.ru/media/6488928-kak-proverit-smetu-podryadchika-na-dom-za-5-minut-7-dyr-i-cheklist-12-blokov) · [Газобетон 150 м² vs Каркасник 100 м² и участок ИЖС](https://tenchat.ru/media/6490076-gazobeton-150-m-ili-karkasnik-100-m-v-2027-smeta-i-proverka-uchastka-izhs)
 
 ---
 
