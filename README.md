@@ -70,6 +70,7 @@
 | Подарок подруге: прогноз на 2027 год | https://myulya.ru/podarok-podruge-prognoz-2027/ |
 
 - **Приложение в RuStore:** https://www.rustore.ru/catalog/app/ru.myulya.app
+- **Публичные разборы в Яндекс Дзене:** [Прогноз на 2027 год без «воды»](https://dzen.ru/a/ay_YmCjl50qxJeJO) · [Расклад Таро из 5 карт на сложную развилку](https://dzen.ru/a/ay_efRLaVicdOYRb) · [Совместимость пары по дате рождения](https://dzen.ru/a/ay_jpMnMHBZ6HfOW)
 
 ---
 
