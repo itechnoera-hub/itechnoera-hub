@@ -34,7 +34,7 @@
 | ИИ-администратор для автосервиса | https://stratega.su/ii-administrator-dlya-avtoservisa/ |
 
 - **Контакты STRATEGA Solutions:** `info@stratega.su` · https://stratega.su/ · [Подтверждённый профиль в Яндекс Бизнесе](https://yandex.ru/profile/202107331022)
-- **Публичные разборы в Яндекс Дзене:** [Проверка сметы подрядчика ИЖС за 5 минут](https://dzen.ru/a/ay2Y8eSCgmv0amZs) · [Газобетон 150 м² vs каркас 100 м²](https://dzen.ru/a/azDRi2uvqW4uwVuo) · [Голосовой ИИ-консультант без телефонии](https://dzen.ru/a/ay2alHmUDzMnyd1H) · [4 отрасли: вечерние заявки с сайта](https://dzen.ru/a/azDUxC1r9W0AghVU)
+- **Публичные разборы в Яндекс Дзене:** [Проверка сметы подрядчика ИЖС за 5 минут](https://dzen.ru/a/ay2Y8eSCgmv0amZs) · [Газобетон 150 м² vs каркас 100 м²](https://dzen.ru/a/azDRi2uvqW4uwVuo) · [Голосовой ИИ-консультант без телефонии](https://dzen.ru/a/ay2alHmUDzMnyd1H) · [4 отрасли: вечерние заявки с сайта](https://dzen.ru/a/azDUxC1r9W0AghVU) · [Чек-лист руководителя за 5 минут](https://dzen.ru/a/azF4eXGPV3Cdr4LF)
 - **Экспертные публикации в TenChat:** [Ночные заявки клиник и отелей (Алина)](https://tenchat.ru/media/6488927-golosovoy-iikonsultant-bez-telefonii-nochnyye-zayavki-dlya-klinik-i-oteley) · [4 отрасли: клиники, отели, ИЖС, автосервисы](https://tenchat.ru/media/6491459-vecherniye-zayavki-s-sayta-kak-kliniki-oteli-izhs-i-avtoservisy-zakryvayut-sliv) · [7 дыр и чек-лист 12 блоков сметы ИЖС](https://tenchat.ru/media/6488928-kak-proverit-smetu-podryadchika-na-dom-za-5-minut-7-dyr-i-cheklist-12-blokov) · [Газобетон 150 м² vs Каркасник 100 м² и участок ИЖС](https://tenchat.ru/media/6490076-gazobeton-150-m-ili-karkasnik-100-m-v-2027-smeta-i-proverka-uchastka-izhs)
 
 ---
@@ -70,7 +70,7 @@
 | Подарок подруге: прогноз на 2027 год | https://myulya.ru/podarok-podruge-prognoz-2027/ |
 
 - **Приложение в RuStore:** https://www.rustore.ru/catalog/app/ru.myulya.app
-- **Публичные разборы в Яндекс Дзене:** [Прогноз на 2027 год без «воды»](https://dzen.ru/a/ay_YmCjl50qxJeJO) · [Расклад Таро из 5 карт на сложную развилку](https://dzen.ru/a/ay_efRLaVicdOYRb) · [Совместимость пары по дате рождения](https://dzen.ru/a/ay_jpMnMHBZ6HfOW)
+- **Публичные разборы в Яндекс Дзене:** [Прогноз на 2027 год без «воды»](https://dzen.ru/a/ay_YmCjl50qxJeJO) · [Расклад Таро из 5 карт на сложную развилку](https://dzen.ru/a/ay_efRLaVicdOYRb) · [Совместимость пары по дате рождения](https://dzen.ru/a/ay_jpMnMHBZ6HfOW) · [Распаковка личности и цифровой подарок 2027](https://dzen.ru/a/azF65OzLi1G30fE7)
 
 ---
 
@@ -89,5 +89,5 @@
 
 - **AI-Сметчик ИЖС:** [Чек-лист проверки сметы подрядчика (12 блоков)](https://itechnoera-hub.github.io/izhs-construction-estimate-checklist/) · [Газобетон 150 м² vs Каркасный дом 100 м² (2027) и проверка участка](https://itechnoera-hub.github.io/izhs-construction-estimate-checklist/gazobeton-150-vs-karkas-100.html)
 - **Голосовой ИИ-консультант «Алина»:** [Чек-лист приёмки без телефонии за 30 сек](https://itechnoera-hub.github.io/voice-ai-receptionist-checklist/) · [4 отрасли: стоматологии, отели HoReCa, ИЖС, автосервисы](https://itechnoera-hub.github.io/voice-ai-receptionist-checklist/otraslevye-scenarii.html)
-- **Улики.нет:** [Детективные расследования для двоих на каникулы](https://itechnoera-hub.github.io/browser-detective-games-ru/) · [Семейные дела 12+ без крови](https://itechnoera-hub.github.io/browser-detective-games-ru/semya-12-plus.html) · [Цифровой подарок-сертификат на ДР и 14 февраля](https://itechnoera-hub.github.io/browser-detective-games-ru/podarok-sertifikat.html)
-- **Моя Уля (18+):** [Прогноз на 2027 год (Триада)](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/) · [Расклад Таро из 5 карт на развилку](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/taro-5-kart.html) · [Совместимость пары по дате рождения](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/sovmestimost-po-date.html)
+- **Улики.нет:** [Детективные расследования для двоих на каникулы](https://itechnoera-hub.github.io/browser-detective-games-ru/) · [Семейные дела 12+ без крови](https://itechnoera-hub.github.io/browser-detective-games-ru/semya-12-plus.html) · [Цифровой подарок-сертификат на ДР и 14 февраля](https://itechnoera-hub.github.io/browser-detective-games-ru/podarok-sertifikat.html) · [Подарок на 23 февраля и 8 марта](https://itechnoera-hub.github.io/browser-detective-games-ru/podarok-23-fevralya-8-marta.html)
+- **Моя Уля (18+):** [Прогноз на 2027 год (Триада)](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/) · [Расклад Таро из 5 карт на развилку](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/taro-5-kart.html) · [Совместимость пары по дате рождения](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/sovmestimost-po-date.html) · [Распаковка личности и подарок подруге 2027](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/raspakovka-lichnosti.html)
