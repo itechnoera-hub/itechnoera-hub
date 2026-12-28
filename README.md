@@ -51,7 +51,7 @@
 | Идеи цифрового подарка на 14 февраля / 23 февраля / 8 марта / день рождения | https://ulikinet.ru/podarok-na-14-fevralya/ · https://ulikinet.ru/podarok-na-23-fevralya/ · https://ulikinet.ru/podarok-na-8-marta/ · https://ulikinet.ru/podarok-na-den-rozhdeniya/ |
 | Корпоративные онлайн-расследования для команд | https://ulikinet.ru/corporate/ |
 
-- **Публичные площадки и обзоры:** [Негатив № 17 на itch.io](https://itechnoera-hub.itch.io/negative-17) · [TenChat: Корпоратив без ведущего для HR](https://tenchat.ru/media/6496745-korporativ-bez-veduschego-za-15-minut-detektiv-dlya-hr-na-23-fevralya-i-8-marta) · [Дзен: Каникулы вдвоём](https://dzen.ru/a/ay0yyHpg7k3v9GCp) · [Дзен: Семья 12+ без крови](https://dzen.ru/a/ay2rlY4FUUj4QmAx) · [Дзен: Подарок на ДР / 14 февраля](https://dzen.ru/a/ay2vtsnMHBZ6zIDR) · [Дзен: Подарок на 23 февраля и 8 марта](https://dzen.ru/a/azGF1mOUAEO1iuZq) · [Дзен: 26 дел в браузере](https://dzen.ru/a/azGHjlJyIwWUFexd)
+- **Публичные площадки и обзоры:** [Яндекс Бизнес Улики.нет](https://yandex.ru/profile/105041391403) · [Негатив № 17 на itch.io](https://itechnoera-hub.itch.io/negative-17) · [TenChat: Корпоратив без ведущего для HR](https://tenchat.ru/media/6496745-korporativ-bez-veduschego-za-15-minut-detektiv-dlya-hr-na-23-fevralya-i-8-marta) · [Дзен: Каникулы вдвоём](https://dzen.ru/a/ay0yyHpg7k3v9GCp) · [Дзен: Семья 12+ без крови](https://dzen.ru/a/ay2rlY4FUUj4QmAx) · [Дзен: Подарок на ДР / 14 февраля](https://dzen.ru/a/ay2vtsnMHBZ6zIDR) · [Дзен: Подарок на 23 февраля и 8 марта](https://dzen.ru/a/azGF1mOUAEO1iuZq) · [Дзен: 26 дел в браузере](https://dzen.ru/a/azGHjlJyIwWUFexd)
 
 ---
 
@@ -69,7 +69,7 @@
 | Спокойный бережный диалог с Улей | https://myulya.ru/ii-sobesednik/ |
 | Подарок подруге: прогноз на 2027 год | https://myulya.ru/podarok-podruge-prognoz-2027/ |
 
-- **Приложение в RuStore:** https://www.rustore.ru/catalog/app/ru.myulya.app
+- **Приложение в RuStore и профили:** [RuStore](https://www.rustore.ru/catalog/app/ru.myulya.app) · [Яндекс Бизнес Моя Уля](https://yandex.ru/profile/218101813483)
 - **Публичные разборы в Яндекс Дзене:** [Прогноз на 2027 год без «воды»](https://dzen.ru/a/ay_YmCjl50qxJeJO) · [Расклад Таро из 5 карт на сложную развилку](https://dzen.ru/a/ay_efRLaVicdOYRb) · [Совместимость пары по дате рождения](https://dzen.ru/a/ay_jpMnMHBZ6HfOW) · [Распаковка личности и цифровой подарок 2027](https://dzen.ru/a/azF65OzLi1G30fE7)
 
 ---
